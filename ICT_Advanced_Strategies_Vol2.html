@@ -1,0 +1,1710 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT Advanced Strategies Vol 2 - Professional Concepts & Unique Entry Models</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <style>
+      :root {
+        --font-family: 'Arial', 'Helvetica', sans-serif;
+        --line-height: 1.5;
+        --spacing: 1.5rem;
+        --color-text: #000000;
+        --color-heading: #1a237e;
+        --color-bullish: #0d47a1;
+        --color-bearish: #b71c1c;
+        --color-neutral: #4a148c;
+        --border-color: #dee2e6;
+      }
+
+      body {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 32px 80px;
+        position: relative;
+        box-sizing: border-box;
+        background-color: #ffffff;
+        color: #000000;
+        font-family: var(--font-family);
+        line-height: var(--line-height);
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Arial', sans-serif;
+        color: var(--color-heading);
+        margin-top: 2rem;
+        margin-bottom: 1rem;
+        font-weight: bold;
+      }
+
+      h1 {
+        text-align: center;
+        font-size: 24pt;
+        text-transform: uppercase;
+        border-bottom: 2px solid var(--color-heading);
+        padding-bottom: 20px;
+        margin-bottom: 40px;
+      }
+
+      h2 {
+        font-size: 18pt;
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 5px;
+        color: #2c3e50;
+      }
+
+      h3 {
+        font-size: 14pt;
+        color: #455a64;
+        margin-top: 1.5rem;
+      }
+
+      h4 {
+        font-size: 12pt;
+        color: #546e7a;
+      }
+
+      p {
+        text-align: justify;
+        margin-bottom: 1rem;
+        font-size: 11pt;
+      }
+
+      ul, ol {
+        margin-bottom: 1rem;
+        padding-left: 2rem;
+      }
+
+      li {
+        margin-bottom: 0.5rem;
+        font-size: 11pt;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 10pt;
+      }
+
+      th, td {
+        border: 1px solid #000;
+        padding: 8px 12px;
+        text-align: left;
+        color: #000;
+      }
+
+      th {
+        background-color: #f0f0f0;
+        font-weight: bold;
+      }
+
+      .note-box {
+        border: 1px solid #000;
+        background-color: #f8f9fa;
+        padding: 15px;
+        margin: 20px 0;
+      }
+
+      .bullish-box {
+        border-left: 4px solid var(--color-bullish);
+        background-color: #e3f2fd;
+        padding: 15px;
+        margin: 10px 0;
+      }
+
+      .bearish-box {
+        border-left: 4px solid var(--color-bearish);
+        background-color: #ffebee;
+        padding: 15px;
+        margin: 10px 0;
+      }
+
+      .advanced-box {
+        border-left: 4px solid var(--color-neutral);
+        background-color: #f3e5f5;
+        padding: 15px;
+        margin: 10px 0;
+      }
+
+      .case-study {
+        border: 1px solid #999;
+        padding: 20px;
+        margin: 25px 0;
+        background-color: #fff;
+      }
+
+      .case-study h4 {
+        margin-top: 0;
+        color: var(--color-neutral);
+        text-transform: uppercase;
+        font-size: 12pt;
+        letter-spacing: 1px;
+      }
+
+      .timestamp {
+        font-family: 'Courier New', monospace;
+        font-weight: bold;
+        color: #333;
+      }
+
+      .toc {
+        background-color: #f9f9f9;
+        border: 1px solid #ddd;
+        padding: 20px;
+        margin-bottom: 40px;
+      }
+
+      .toc h2 {
+        text-align: center;
+        margin-top: 0;
+        font-size: 16pt;
+      }
+
+      .toc ul {
+        list-style-type: none;
+        padding-left: 0;
+        columns: 2;
+      }
+
+      .toc li {
+        margin-bottom: 8px;
+      }
+
+      .page-break {
+        margin-top: 50px;
+        border-top: 1px dashed #ccc;
+        padding-top: 50px;
+      }
+
+      .warning-text {
+        color: var(--color-bearish);
+        font-weight: bold;
+      }
+
+      .metadata-header {
+        text-align: center;
+        font-size: 10pt;
+        color: #666;
+        margin-bottom: 40px;
+      }
+
+      .pro-tip {
+        background-color: #fff3cd;
+        border-left: 4px solid #ffc107;
+        padding: 12px;
+        margin: 15px 0;
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="metadata-header">
+      INSTITUTIONAL TRADING MASTERCLASS SERIES - VOL 2<br>
+      ADVANCED & UNIQUE ICT CONCEPTS | 2024 PROFESSIONAL EDITION
+    </div>
+
+    <h1>ICT Advanced Strategies<br>Volume 2: Professional Concepts & Unique Entry Models</h1>
+
+    <div class="toc">
+      <h2>Table of Contents - Volume 2</h2>
+      <p style="text-align: center; font-style: italic; margin-bottom: 15px">
+        UNIQUE STRATEGIES NOT COVERED IN VOLUME 1
+      </p>
+      <ul>
+        <li>01. Trendline Liquidity - The Engineered Trap</li>
+        <li>02. NWOG & NDOG - Opening Gap Strategies</li>
+        <li>03. Balanced Price Range (BPR) Trading</li>
+        <li>04. Volumetric Inefficiencies Deep Dive</li>
+        <li>05. Volume Imbalance vs Fair Value Gap</li>
+        <li>06. Standard Deviation Price Projections</li>
+        <li>07. Institutional Reference Points (IRP)</li>
+        <li>08. Weekly Profile Architecture</li>
+        <li>09. Quarterly Theory & Seasonal Shifts</li>
+        <li>10. Advanced SMT Divergence Types</li>
+        <li>11. The 2022 Model - Complete Breakdown</li>
+        <li>12. Algorithmic Price Delivery Sequences</li>
+        <li>13. Opening Price Range Strategies</li>
+        <li>14. Time Distortion Entry Model</li>
+        <li>15. Inverse Propulsion Blocks</li>
+        <li>16. Commitment of Traders (COT) Integration</li>
+        <li>17. Multi-Leg Distribution Patterns</li>
+        <li>18. The Institutional Candle Pattern</li>
+        <li>19. Advanced Position Building (Scaling)</li>
+        <li>20. Hybrid Model - Combining Multiple Arrays</li>
+      </ul>
+    </div>
+
+    <!-- Section 1: Trendline Liquidity -->
+    <h2>01. Trendline Liquidity - The Engineered Trap</h2>
+    
+    <p>
+      In traditional technical analysis, trendlines are considered "support" or "resistance." In ICT methodology, 
+      <strong>trendlines are engineered liquidity pools</strong> that the algorithm specifically targets for 
+      stop-loss hunting. Retail traders place stops just beyond these diagonal lines, creating a dense cluster 
+      of liquidity that institutional algorithms are programmed to access.
+    </p>
+
+    <h3>Why Trendlines Are Liquidity Traps</h3>
+    <ul>
+      <li><strong>Predictable Placement:</strong> Retail traders use the exact same pivot points to draw trendlines, making stop placement predictable.</li>
+      <li><strong>Concentrated Stops:</strong> Buy stops above ascending trendlines (shorts getting stopped out) and sell stops below descending trendlines (longs getting stopped out).</li>
+      <li><strong>Algorithmic Targeting:</strong> The IPDA algorithm identifies these diagonal levels as "linear liquidity zones" and prioritizes them for execution.</li>
+    </ul>
+
+    <div class="case-study">
+      <h4>Practical Example: Ascending Trendline Violation (EURUSD)</h4>
+      <p><strong>Setup Context:</strong></p>
+      <ul>
+        <li>EURUSD has been in an uptrend for 3 weeks on the Daily timeframe.</li>
+        <li>Retail traders draw an ascending trendline connecting the lows: 1.0800, 1.0820, 1.0850.</li>
+        <li>The trendline projects forward to 1.0880 at the current price action.</li>
+      </ul>
+      
+      <p><strong>The Trap Unfolds:</strong></p>
+      <ol>
+        <li><strong>Monday Morning (London Open):</strong> Price approaches the trendline at 1.0880 and bounces perfectly off it. Retail traders interpret this as "trendline support holding" and enter long.</li>
+        <li><strong>Tuesday Morning:</strong> Price gaps down at open, breaking below the trendline to 1.0870. Retail stops are triggered.</li>
+        <li><strong>The Reversal:</strong> Within 2 hours, price sweeps to 1.0860 (taking all the stops below the trendline), then aggressively reverses back above the trendline to 1.0920.</li>
+      </ol>
+
+      <p><strong>ICT Interpretation:</strong></p>
+      <p>
+        The trendline was never "support." It was a <strong>liquidity line</strong> that the algorithm needed to 
+        pierce to collect sell stops before continuing the true bullish expansion. The proper trade was to wait 
+        for the trendline violation, identify the sweep low (1.0860), and enter long at the FVG or Order Block 
+        that formed during the reversal.
+      </p>
+    </div>
+
+    <div class="note-box">
+      <strong>Trading Rule:</strong> Never place stops directly beyond trendlines. Instead, identify the trendline 
+      as a liquidity target. Wait for it to be violated, then look for the reversal setup using proper PD Arrays 
+      (Order Blocks, FVGs) that form during the liquidity sweep.
+    </div>
+
+    <h3>The Trendline Liquidity Entry Model</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Step</th>
+          <th>Action</th>
+          <th>Confirmation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Identify a well-established trendline (3+ touches)</td>
+          <td>Must be obvious to retail traders</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Wait for trendline violation (price breaks through with conviction)</td>
+          <td>Candle close beyond the trendline</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Identify the liquidity sweep (wick beyond trendline taking stops)</td>
+          <td>Sharp wick rejecting the violation</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Look for Market Structure Shift (MSS) back in original trend direction</td>
+          <td>Break of swing point on lower timeframe</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Enter at the FVG or Order Block created during the reversal</td>
+          <td>Limit order placement</td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>Stop Loss: 5-10 pips beyond the sweep wick</td>
+          <td>Risk management</td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td>Target: Next opposing liquidity pool (previous high/low)</td>
+          <td>Minimum 1:3 RR</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="page-break"></div>
+
+    <!-- Section 2: NWOG & NDOG -->
+    <h2>02. NWOG & NDOG - Opening Gap Strategies</h2>
+    
+    <p>
+      <strong>New Week Opening Gap (NWOG)</strong> and <strong>New Day Opening Gap (NDOG)</strong> are specific 
+      inefficiencies that form at the opening of a new trading week or day. These gaps represent algorithmic 
+      imbalances that price is magnetically drawn to rebalance.
+    </p>
+
+    <h3>Defining the Opening Gaps</h3>
+    <ul>
+      <li>
+        <strong>NWOG:</strong> The gap between Friday's close (5:00 PM EST) and Sunday's open (6:00 PM EST). 
+        This gap often occurs due to weekend news and institutional rebalancing at the week's start.
+      </li>
+      <li>
+        <strong>NDOG:</strong> The gap between the previous day's close (5:00 PM EST) and the new day's open 
+        (6:00 PM EST for Forex, 9:30 AM EST for equities). Daily gaps are more common in equity indices than currency pairs.
+      </li>
+    </ul>
+
+    <div class="bullish-box">
+      <strong>Key Principle:</strong> Opening gaps act as <strong>magnets</strong>. If price opens away from a gap, 
+      the algorithm is programmed to return and fill (or partially fill) that gap within the same week/day. 
+      This creates high-probability reversal zones.
+    </div>
+
+    <h3>The NWOG Trading Strategy</h3>
+    
+    <div class="case-study">
+      <h4>NWOG Scenario: Gap Fill on GBPUSD</h4>
+      <p><strong>Setup:</strong></p>
+      <ul>
+        <li><strong>Friday 5:00 PM Close:</strong> GBPUSD closes at 1.2650.</li>
+        <li><strong>Sunday 6:00 PM Open:</strong> Market opens at 1.2620 (30-pip gap down).</li>
+        <li><strong>Gap Range:</strong> 1.2620 (Sunday open) to 1.2650 (Friday close).</li>
+      </ul>
+
+      <p><strong>Trade Execution:</strong></p>
+      <ol>
+        <li><strong>Sunday Evening:</strong> Price continues lower during Asian session to 1.2600 (away from gap).</li>
+        <li><strong>Monday London Open:</strong> Price begins to reverse higher.</li>
+        <li><strong>Entry Signal:</strong> Price breaks above a M15 Swing High (MSS), leaving a Bullish FVG at 1.2610.</li>
+        <li><strong>Action:</strong> Place Buy Limit at 1.2610 (FVG). Target: 1.2650 (top of NWOG gap).</li>
+        <li><strong>Stop Loss:</strong> Below 1.2600 (sweep low).</li>
+        <li><strong>Outcome:</strong> Price fills to 1.2645 (98% gap fill) within Tuesday morning, yielding 35 pips on the trade.</li>
+      </ol>
+    </div>
+
+    <h3>Gap Fill Probability Matrix</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Gap Size</th>
+          <th>Fill Probability</th>
+          <th>Typical Timeframe</th>
+          <th>Strategy</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>&lt; 20 pips</td>
+          <td>95%+</td>
+          <td>Within 24-48 hours</td>
+          <td>Aggressive full-gap target</td>
+        </tr>
+        <tr>
+          <td>20-50 pips</td>
+          <td>80-90%</td>
+          <td>Within the same week</td>
+          <td>Target 50% gap fill (Consequent Encroachment)</td>
+        </tr>
+        <tr>
+          <td>50-100 pips</td>
+          <td>60-70%</td>
+          <td>Within 2 weeks</td>
+          <td>Partial fill likely; monitor for reversal at 50%</td>
+        </tr>
+        <tr>
+          <td>&gt; 100 pips</td>
+          <td>40-50%</td>
+          <td>May take months</td>
+          <td>Mark as HTF magnet; avoid immediate trades</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="pro-tip">
+      <strong>Pro Tip:</strong> The 50% level (Consequent Encroachment) of a NWOG is the highest probability 
+      target. Price doesn't always need to completely fill the gap—institutions often just rebalance to fair value (50%).
+    </div>
+
+    <h3>NDOG for Index Traders (ES/NQ)</h3>
+    <p>
+      Equity index futures (ES, NQ) commonly gap on daily opens due to overnight news. The strategy is identical 
+      to NWOG but applied to the daily timeframe.
+    </p>
+
+    <div class="case-study">
+      <h4>NDOG Example: ES (S&P 500 Futures)</h4>
+      <ul>
+        <li><strong>Previous Day Close (4:00 PM):</strong> ES closes at 4500.00.</li>
+        <li><strong>Next Day Open (9:30 AM):</strong> ES gaps up to 4520.00 (20-point gap).</li>
+        <li><strong>Morning Action:</strong> Price rallies to 4530.00 at 10:00 AM, creating Equal Highs.</li>
+        <li><strong>The Setup:</strong> Price sweeps the EQH at 4532.00 at 10:30 AM, then reverses sharply.</li>
+        <li><strong>Entry:</strong> Short at the Bearish FVG formed at 4525.00. Target: 4510.00 (50% of gap).</li>
+        <li><strong>Result:</strong> Gap fills to 4508.00 by 12:00 PM. 17-point move = $850 per contract.</li>
+      </ul>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 3: Balanced Price Range -->
+    <h2>03. Balanced Price Range (BPR) Trading</h2>
+    
+    <p>
+      A <strong>Balanced Price Range (BPR)</strong> is a consolidation zone where price has traded efficiently 
+      on both sides of a midpoint, leaving no Fair Value Gaps or inefficiencies. Unlike FVGs, which are magnets, 
+      BPRs are areas where price is likely to <strong>pass through quickly</strong> with minimal resistance, 
+      since there's no unfilled institutional interest.
+    </p>
+
+    <h3>Characteristics of a BPR</h3>
+    <ul>
+      <li><strong>Two-Sided Auction:</strong> Price oscillates above and below a central pivot multiple times.</li>
+      <li><strong>No FVGs:</strong> The range is "clean"—no gaps exist within the consolidation.</li>
+      <li><strong>Time Balance:</strong> Price spends roughly equal time on both sides of the midpoint.</li>
+      <li><strong>Low Priority for Rebalancing:</strong> Since the range is already balanced, the algorithm does not prioritize returning here.</li>
+    </ul>
+
+    <div class="note-box">
+      <strong>Trading Implication:</strong> When price re-enters a BPR from outside, expect it to <strong>pass 
+      through to the opposite side</strong> with minimal resistance. This creates high-probability trend continuation trades.
+    </div>
+
+    <h3>The BPR Breakout Model</h3>
+    
+    <div class="case-study">
+      <h4>BPR Breakout: USDJPY Example</h4>
+      <p><strong>Phase 1: Formation</strong></p>
+      <ul>
+        <li>USDJPY consolidates between 149.00 and 149.50 for 8 hours (Asian + Early London sessions).</li>
+        <li>Price touches 149.00 three times and 149.50 four times, never leaving a gap.</li>
+        <li>This 50-pip range is a <strong>Balanced Price Range</strong>.</li>
+      </ul>
+
+      <p><strong>Phase 2: Breakout</strong></p>
+      <ul>
+        <li><span class="timestamp">10:00 AM EST:</span> Price breaks above 149.50, reaching 149.70 (London Close).</li>
+        <li><span class="timestamp">2:00 PM EST:</span> NY PM session begins. Price retraces back into the BPR to 149.45.</li>
+      </ul>
+
+      <p><strong>Phase 3: The Trade</strong></p>
+      <ul>
+        <li><strong>Logic:</strong> Since the BPR is balanced, price should pass through quickly back to the upside.</li>
+        <li><strong>Entry:</strong> Buy Limit at 149.45 (within BPR). No need to wait for the full retracement to 149.00.</li>
+        <li><strong>Stop:</strong> 149.25 (below BPR midpoint at 149.25).</li>
+        <li><strong>Target:</strong> 150.00 (next psychological resistance / liquidity target).</li>
+        <li><strong>Outcome:</strong> Price rejects at 149.45, rallies through the BPR ceiling at 149.50, and reaches 149.95 within 1 hour.</li>
+      </ul>
+    </div>
+
+    <h3>BPR vs FVG: Key Differences</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Characteristic</th>
+          <th>Fair Value Gap (FVG)</th>
+          <th>Balanced Price Range (BPR)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Formation</strong></td>
+          <td>Rapid price movement leaving inefficiency</td>
+          <td>Slow consolidation with two-sided auction</td>
+        </tr>
+        <tr>
+          <td><strong>Retracement Behavior</strong></td>
+          <td>Price seeks to fill/rebalance the gap</td>
+          <td>Price passes through quickly (no rebalancing needed)</td>
+        </tr>
+        <tr>
+          <td><strong>Institutional Interest</strong></td>
+          <td>High (unfilled orders exist)</td>
+          <td>Low (orders already filled during consolidation)</td>
+        </tr>
+        <tr>
+          <td><strong>Trading Strategy</strong></td>
+          <td>Enter at the gap for reversal/continuation</td>
+          <td>Enter at BPR edge for continuation breakout</td>
+        </tr>
+        <tr>
+          <td><strong>Probability of Hold</strong></td>
+          <td>High (70-80%)</td>
+          <td>Low (price should violate quickly)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="page-break"></div>
+
+    <!-- Section 4: Volumetric Inefficiencies -->
+    <h2>04. Volumetric Inefficiencies Deep Dive</h2>
+    
+    <p>
+      While Fair Value Gaps focus on <strong>price inefficiency</strong>, <strong>Volumetric Inefficiencies</strong> 
+      focus on <strong>time-based imbalances</strong>. These occur when price moves so quickly that there's 
+      insufficient time for proper two-way auction, regardless of whether a traditional FVG is visible.
+    </p>
+
+    <h3>Identifying Volumetric Inefficiencies</h3>
+    <ul>
+      <li><strong>Rapid Candle Sequences:</strong> Multiple candles in the same direction with minimal retracement (e.g., 5 consecutive bullish candles).</li>
+      <li><strong>Low Time at Price (TAP):</strong> Price spends less than 2-3 candles in a given range before moving.</li>
+      <li><strong>Wide-Range Candles:</strong> Candles significantly larger than the ATR (Average True Range).</li>
+    </ul>
+
+    <div class="advanced-box">
+      <strong>Advanced Concept:</strong> Volumetric Inefficiencies are especially relevant in <strong>Market Maker 
+      Sell/Buy Models (MMSM/MMBM)</strong> during the "Low Resistance Liquidity Run" phase. The algorithm facilitates 
+      easy movement through these zones, but once the run is complete, price often returns to rebalance.
+    </div>
+
+    <h3>Volume Imbalance (VI) - Precise Definition</h3>
+    <p>
+      A <strong>Volume Imbalance</strong> is a subset of volumetric inefficiency, specifically defined as the gap 
+      between <strong>Candle 1 Close</strong> and <strong>Candle 2 Open</strong> within a three-candle sequence.
+    </p>
+
+    <div class="note-box">
+      <strong>Formula:</strong><br>
+      • Bullish VI: Candle 1 closes at 1.0850, Candle 2 opens at 1.0855 → VI Range = 1.0850 to 1.0855<br>
+      • The gap represents unfilled limit orders between the close and open.
+    </div>
+
+    <div class="case-study">
+      <h4>Volume Imbalance Trade: Gold (XAUUSD)</h4>
+      <p><strong>Setup Context:</strong></p>
+      <ul>
+        <li>Gold is in a bullish trend on H1, rallying from 2000.00 to 2030.00 over 12 hours.</li>
+        <li>During the rally, identify a sequence where Candle A closes at 2015.00 and Candle B opens at 2017.50.</li>
+        <li>This creates a <strong>2.5-point Volume Imbalance</strong> (2015.00 to 2017.50).</li>
+      </ul>
+
+      <p><strong>The Opportunity:</strong></p>
+      <ul>
+        <li>Gold reaches 2030.00, then begins retracing.</li>
+        <li><strong>Expectation:</strong> Price will retrace to fill the VI at 2015.00-2017.50.</li>
+        <li><strong>Entry:</strong> Buy Limit at 2016.00 (mid-point of VI, the Consequent Encroachment).</li>
+        <li><strong>Stop:</strong> 2012.00 (below the VI).</li>
+        <li><strong>Target:</strong> 2030.00 (return to the high).</li>
+        <li><strong>Result:</strong> Price taps 2016.50, immediately reverses, and reaches 2028.00 within 3 hours.</li>
+      </ul>
+    </div>
+
+    <h3>Volumetric Inefficiency Hierarchy</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Priority</th>
+          <th>Rebalance Probability</th>
+          <th>Timeframe</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Volume Imbalance (VI)</strong></td>
+          <td>Highest</td>
+          <td>85-90%</td>
+          <td>Within same session/day</td>
+        </tr>
+        <tr>
+          <td><strong>Fair Value Gap (FVG)</strong></td>
+          <td>High</td>
+          <td>70-80%</td>
+          <td>Within 1-3 days</td>
+        </tr>
+        <tr>
+          <td><strong>Liquidity Void</strong></td>
+          <td>Medium-High</td>
+          <td>60-70%</td>
+          <td>Variable (days to weeks)</td>
+        </tr>
+        <tr>
+          <td><strong>Balanced Price Range (BPR)</strong></td>
+          <td>Low</td>
+          <td>20-30%</td>
+          <td>Typically not rebalanced</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="page-break"></div>
+
+    <!-- Section 5: Volume Imbalance vs FVG -->
+    <h2>05. Volume Imbalance vs Fair Value Gap - Technical Comparison</h2>
+    
+    <p>
+      Understanding the distinction between Volume Imbalance (VI) and Fair Value Gap (FVG) is critical for precision entries.
+    </p>
+
+    <h3>Structural Differences</h3>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>Aspect</th>
+          <th>Fair Value Gap (FVG)</th>
+          <th>Volume Imbalance (VI)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Candles Required</strong></td>
+          <td>3 candles</td>
+          <td>2 candles (within a 3-candle context)</td>
+        </tr>
+        <tr>
+          <td><strong>Gap Location</strong></td>
+          <td>Between Candle 1 High and Candle 3 Low (Bullish)<br>Between Candle 1 Low and Candle 3 High (Bearish)</td>
+          <td>Between Candle 1 Close and Candle 2 Open</td>
+        </tr>
+        <tr>
+          <td><strong>Size</strong></td>
+          <td>Typically larger (10+ pips)</td>
+          <td>Often smaller (2-8 pips)</td>
+        </tr>
+        <tr>
+          <td><strong>Fill Priority</strong></td>
+          <td>Medium-High</td>
+          <td>Highest</td>
+        </tr>
+        <tr>
+          <td><strong>Typical Use</strong></td>
+          <td>Swing trade entries (HTF confirmation)</td>
+          <td>Scalp/day trade entries (LTF precision)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="bullish-box">
+      <strong>Nested Efficiency:</strong> A Volume Imbalance often exists <em>inside</em> a Fair Value Gap. 
+      When both are present, the VI (being smaller and more precise) is the ideal entry point, while the full 
+      FVG serves as the stop-loss boundary.
+    </div>
+
+    <div class="case-study">
+      <h4>Nested VI Inside FVG: EURUSD Precision Entry</h4>
+      <p><strong>Context:</strong></p>
+      <ul>
+        <li>EURUSD H1 chart shows a bullish displacement.</li>
+        <li><strong>Candle 1 (10:00):</strong> Bearish close at 1.0850</li>
+        <li><strong>Candle 2 (11:00):</strong> Opens at 1.0852, closes at 1.0870 (strong bullish)</li>
+        <li><strong>Candle 3 (12:00):</strong> Opens at 1.0871, closes at 1.0890</li>
+      </ul>
+
+      <p><strong>Analysis:</strong></p>
+      <ul>
+        <li><strong>FVG:</strong> Gap between Candle 1 High (1.0851) and Candle 3 Low (1.0869) = <span style="color: #0d47a1;">1.0851 to 1.0869 (18 pips)</span></li>
+        <li><strong>VI:</strong> Gap between Candle 1 Close (1.0850) and Candle 2 Open (1.0852) = <span style="color: #b71c1c;">1.0850 to 1.0852 (2 pips)</span></li>
+      </ul>
+
+      <p><strong>Entry Strategy:</strong></p>
+      <ul>
+        <li><strong>Conservative Trader:</strong> Buy Limit at 1.0860 (50% of FVG). Stop at 1.0848 (below FVG).</li>
+        <li><strong>Aggressive Trader:</strong> Buy Limit at 1.0851 (the VI, most precise level). Stop at 1.0848.</li>
+        <li><strong>Outcome:</strong> Price retraces to 1.0852, taps the VI, and reverses without filling the full FVG. Aggressive trader enters at optimal price.</li>
+      </ul>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 6: Standard Deviation Projections -->
+    <h2>06. Standard Deviation Price Projections</h2>
+    
+    <p>
+      Standard Deviation (SD) projections are probabilistic targets based on historical volatility. In ICT methodology, 
+      SD levels are used to project <strong>algorithmic price objectives</strong> from key institutional reference points.
+    </p>
+
+    <h3>Standard Deviation Levels</h3>
+    <p>
+      Standard Deviation is calculated from a mean (typically a significant pivot or opening price). ICT uses SD 
+      as a mechanical framework for profit targets:
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>SD Level</th>
+          <th>Probability of Reach</th>
+          <th>Use Case</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>-1 SD / +1 SD</strong></td>
+          <td>68%</td>
+          <td>Conservative target; high-probability zone</td>
+        </tr>
+        <tr>
+          <td><strong>-2 SD / +2 SD</strong></td>
+          <td>95%</td>
+          <td>Extended target; requires strong momentum</td>
+        </tr>
+        <tr>
+          <td><strong>-3 SD / +3 SD</strong></td>
+          <td>99.7%</td>
+          <td>Extreme target; only in high-volatility events (NFP, FOMC)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Calculating SD from a Daily Open</h3>
+    <div class="note-box">
+      <strong>Method:</strong>
+      <ol>
+        <li>Identify the Daily Open price (midnight NY time for Forex, 9:30 AM for equities).</li>
+        <li>Calculate the Average True Range (ATR) for the past 20 days.</li>
+        <li>1 SD = ATR × 0.5 (approximation for intraday moves).</li>
+        <li>Project levels: Daily Open ± 1 SD, ± 2 SD, ± 3 SD.</li>
+      </ol>
+    </div>
+
+    <div class="case-study">
+      <h4>SD Projection Example: NQ (Nasdaq Futures)</h4>
+      <p><strong>Data:</strong></p>
+      <ul>
+        <li><strong>Daily Open:</strong> 15,000.00 (9:30 AM EST)</li>
+        <li><strong>ATR(20):</strong> 160 points</li>
+        <li><strong>1 SD:</strong> 160 × 0.5 = 80 points</li>
+      </ul>
+
+      <p><strong>Projected Levels:</strong></p>
+      <ul>
+        <li><strong>+1 SD:</strong> 15,080.00</li>
+        <li><strong>+2 SD:</strong> 15,160.00</li>
+        <li><strong>-1 SD:</strong> 14,920.00</li>
+        <li><strong>-2 SD:</strong> 14,840.00</li>
+      </ul>
+
+      <p><strong>Trade Execution:</strong></p>
+      <ul>
+        <li>Market rallies from 15,000 to 15,070 by 11:00 AM (approaching +1 SD).</li>
+        <li><strong>Action:</strong> Take partials at 15,075 (just before +1 SD). Expect resistance or reversal here.</li>
+        <li><strong>Outcome:</strong> Price peaks at 15,082, then retraces to 15,040. The +1 SD acted as a magnet and resistance.</li>
+      </ul>
+    </div>
+
+    <div class="pro-tip">
+      <strong>Pro Tip:</strong> Combine SD levels with PD Arrays. If a +1 SD projection aligns with a Bearish Order Block, 
+      the confluence creates an extremely high-probability reversal zone.
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 7: Institutional Reference Points (IRP) -->
+    <h2>07. Institutional Reference Points (IRP)</h2>
+    
+    <p>
+      <strong>Institutional Reference Points (IRP)</strong> are specific time-stamped price levels that institutional 
+      algorithms use as anchors for measuring premium and discount. These are not arbitrary—they are hardcoded into 
+      the IPDA as reference points for rebalancing.
+    </p>
+
+    <h3>Key IRPs</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Reference Point</th>
+          <th>Time (EST)</th>
+          <th>Significance</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Midnight Open</strong></td>
+          <td>00:00 (Midnight)</td>
+          <td>Daily algorithmic reset; marks the true start of the trading day for Forex</td>
+        </tr>
+        <tr>
+          <td><strong>Asian Session High/Low</strong></td>
+          <td>00:00 - 02:00</td>
+          <td>Defines the initial range for London manipulation</td>
+        </tr>
+        <tr>
+          <td><strong>London Open</strong></td>
+          <td>03:00</td>
+          <td>First major liquidity injection; often forms the day's high or low</td>
+        </tr>
+        <tr>
+          <td><strong>8:30 News Level</strong></td>
+          <td>08:30</td>
+          <td>Pre-news price level; used as anchor for volatility expansion</td>
+        </tr>
+        <tr>
+          <td><strong>NY Open (Equities)</strong></td>
+          <td>09:30</td>
+          <td>Equity market open; high volatility injection point</td>
+        </tr>
+        <tr>
+          <td><strong>London Close</strong></td>
+          <td>11:00</td>
+          <td>Profit-taking reference; often marks a reversal point</td>
+        </tr>
+        <tr>
+          <td><strong>NY Lunch Low/High</strong></td>
+          <td>12:00 - 13:00</td>
+          <td>Low-probability zone; avoid trading during this time</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Using IRPs for Bias Development</h3>
+    <p>
+      The relationship between current price and the nearest IRP determines intraday bias:
+    </p>
+
+    <ul>
+      <li><strong>Above IRP = Premium:</strong> If current price is above the London Open, the algorithm considers this "expensive" and is likely to facilitate a move back down (or at least a retracement).</li>
+      <li><strong>Below IRP = Discount:</strong> If current price is below the London Open, the algorithm considers this "cheap" and is likely to facilitate a move back up.</li>
+    </ul>
+
+    <div class="case-study">
+      <h4>IRP Strategy: Trading the Midnight Open</h4>
+      <p><strong>Concept:</strong></p>
+      <p>
+        The Midnight Open (00:00 EST) is the most important IRP for Forex. Price often oscillates around this 
+        level throughout the day, using it as a pivot for determining premium vs. discount.
+      </p>
+
+      <p><strong>Example: GBPUSD</strong></p>
+      <ul>
+        <li><strong>Midnight Open:</strong> 1.2700</li>
+        <li><strong>Asian Low:</strong> 1.2680 (below Midnight Open = Discount)</li>
+        <li><strong>London Open (03:00):</strong> Price rallies from 1.2680 to 1.2720 (above Midnight Open = Premium)</li>
+      </ul>
+
+      <p><strong>Trade Setup:</strong></p>
+      <ul>
+        <li><strong>07:00 EST:</strong> Price is at 1.2730 (30 pips in Premium relative to Midnight Open).</li>
+        <li><strong>Bias:</strong> Expect price to retrace back toward the Midnight Open (1.2700) for rebalancing.</li>
+        <li><strong>Entry:</strong> Wait for a Bearish FVG to form on M15, then enter short targeting 1.2700.</li>
+        <li><strong>Outcome:</strong> Price retraces to 1.2705 by 09:00, rebalancing to the IRP.</li>
+      </ul>
+    </div>
+
+    <div class="advanced-box">
+      <strong>Advanced Application:</strong> When price crosses an IRP with strong momentum (e.g., breaks above 
+      Midnight Open with a 20-pip impulse), this signals a <strong>shift in premium/discount polarity</strong>. 
+      The IRP then acts as support/resistance for the remainder of the session.
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 8: Weekly Profile Architecture -->
+    <h2>08. Weekly Profile Architecture</h2>
+    
+    <p>
+      The <strong>Weekly Profile</strong> is a framework for understanding how institutional algorithms distribute 
+      price across a 5-day trading week. Each day of the week has a probabilistic "role" in the larger weekly narrative.
+    </p>
+
+    <h3>The Weekly Fractal</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Typical Algorithmic Behavior</th>
+          <th>Trading Implication</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Monday</strong></td>
+          <td><strong>Judas Swing / Manipulation</strong><br>Often reverses Sunday's opening direction</td>
+          <td>Low-confidence day; wait for Tuesday confirmation</td>
+        </tr>
+        <tr>
+          <td><strong>Tuesday</strong></td>
+          <td><strong>True Weekly Direction Established</strong><br>Displacement in the intended weekly direction</td>
+          <td>High-confidence day for trend alignment</td>
+        </tr>
+        <tr>
+          <td><strong>Wednesday</strong></td>
+          <td><strong>Profit Taking / Retracement</strong><br>Institutions take partials from Monday-Tuesday moves</td>
+          <td>Counter-trend day; trade retracements into PD Arrays</td>
+        </tr>
+        <tr>
+          <td><strong>Thursday</strong></td>
+          <td><strong>Expansion / Extension</strong><br>Final push toward weekly objectives</td>
+          <td>Last opportunity for trend continuation trades</td>
+        </tr>
+        <tr>
+          <td><strong>Friday</strong></td>
+          <td><strong>Consolidation / Range Day</strong><br>Weekly objectives met; low momentum</td>
+          <td>Avoid new positions; close existing trades</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="case-study">
+      <h4>Weekly Profile Trade: EURUSD</h4>
+      <p><strong>Week Context:</strong></p>
+      <ul>
+        <li><strong>Previous Week Close:</strong> 1.0850 (Friday 5:00 PM)</li>
+        <li><strong>Monday Open:</strong> 1.0840 (Gap down 10 pips)</li>
+      </ul>
+
+      <p><strong>Day-by-Day Breakdown:</strong></p>
+      <ul>
+        <li><strong>Monday:</strong> Price rallies from 1.0840 to 1.0870 (30-pip move up). Retail interpretation: "Bullish week ahead."</li>
+        <li><strong>Monday Close:</strong> 1.0865</li>
+        <li><strong>Tuesday London Open:</strong> Price sweeps Monday's high at 1.0872, then aggressively reverses, breaking below Monday's low (1.0840). <em>This is the TRUE weekly direction: Bearish.</em></li>
+        <li><strong>Tuesday Close:</strong> 1.0820 (45-pip decline)</li>
+        <li><strong>Wednesday:</strong> Price retraces to 1.0840 (back to Monday low = retracement into a Breaker Block).</li>
+        <li><strong>Entry:</strong> Short at 1.0840 Breaker Block. Stop: 1.0850. Target: 1.0780 (Weekly Low projection).</li>
+        <li><strong>Thursday-Friday:</strong> Price continues lower to 1.0785, meeting the weekly objective.</li>
+      </ul>
+
+      <p><strong>Lesson:</strong></p>
+      <p>
+        Monday's rally was the <strong>Judas Swing</strong>. Tuesday's reversal confirmed the true weekly bias. 
+        By understanding the Weekly Profile, you avoided buying on Monday and instead waited for the bearish 
+        confirmation on Tuesday.
+      </p>
+    </div>
+
+    <div class="note-box">
+      <strong>Weekly Opening Gap (NWOG) Integration:</strong> If a significant NWOG exists, the weekly profile 
+      often revolves around filling that gap. For example, if the market gaps down 50 pips on Sunday, expect 
+      Tuesday-Thursday to work toward rebalancing (filling) that gap.
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 9: Quarterly Theory -->
+    <h2>09. Quarterly Theory & Seasonal Shifts</h2>
+    
+    <p>
+      <strong>Quarterly Theory</strong> posits that institutional algorithms operate on a 90-day (3-month) cycle, 
+      aligning with corporate earnings seasons, fiscal quarters, and central bank policy reviews. Major trend 
+      shifts often occur at the start of a new quarter (January, April, July, October).
+    </p>
+
+    <h3>The Quarterly Cycle</h3>
+    <ul>
+      <li><strong>Month 1 (Jan, Apr, Jul, Oct):</strong> <em>Accumulation / Reversal Month.</em> Institutions reposition for the new quarter. Expect volatility and potential trend reversals.</li>
+      <li><strong>Month 2 (Feb, May, Aug, Nov):</strong> <em>Expansion Month.</em> The new quarterly trend is established and trends strongly.</li>
+      <li><strong>Month 3 (Mar, Jun, Sep, Dec):</strong> <em>Distribution / Profit-Taking Month.</em> Institutions close quarterly positions ahead of earnings and rebalancing.</li>
+    </ul>
+
+    <div class="case-study">
+      <h4>Quarterly Shift Example: GBPUSD (Q4 2023)</h4>
+      <p><strong>Setup:</strong></p>
+      <ul>
+        <li><strong>September (Month 3 of Q3):</strong> GBPUSD rallies from 1.2400 to 1.2700 (300-pip move).</li>
+        <li><strong>September 30 (Quarter End):</strong> Price closes at 1.2680.</li>
+        <li><strong>October 1 (Q4 Start):</strong> Market opens at 1.2670 (slight gap down).</li>
+      </ul>
+
+      <p><strong>Quarterly Theory Expectation:</strong></p>
+      <p>
+        Q3 was bullish. At the start of Q4 (October), expect institutional repositioning. The previous 
+        quarter's trend may reverse or consolidate as new positioning occurs.
+      </p>
+
+      <p><strong>What Happened:</strong></p>
+      <ul>
+        <li><strong>Week 1 of October:</strong> Price swept the September high at 1.2705, then reversed sharply to 1.2550 (155-pip decline).</li>
+        <li><strong>Interpretation:</strong> The sweep was a <strong>quarterly liquidity grab</strong>. Institutions trapped late longs before initiating the new quarterly direction (bearish).</li>
+        <li><strong>Trade:</strong> After the sweep and reversal (MSS), enter short targeting 1.2400 (prior quarter's low). Price reached 1.2380 by end of October.</li>
+      </ul>
+    </div>
+
+    <h3>Seasonal Tendencies</h3>
+    <p>
+      Certain months have historically reliable tendencies due to institutional flows, tax deadlines, and economic cycles:
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Month</th>
+          <th>Tendency</th>
+          <th>Reason</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>January</strong></td>
+          <td>Risk-On (Equities Rally)</td>
+          <td>New Year fund rebalancing; "January Effect"</td>
+        </tr>
+        <tr>
+          <td><strong>May</strong></td>
+          <td>Risk-Off (Sell in May)</td>
+          <td>Summer liquidity drain; "Sell in May and Go Away"</td>
+        </tr>
+        <tr>
+          <td><strong>September</strong></td>
+          <td>Bearish (Equities)</td>
+          <td>Q3 end profit-taking; historically worst month for stocks</td>
+        </tr>
+        <tr>
+          <td><strong>November-December</strong></td>
+          <td>Bullish (Santa Rally)</td>
+          <td>Year-end portfolio window dressing; holiday optimism</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="pro-tip">
+      <strong>Pro Tip:</strong> Combine seasonal tendencies with higher timeframe structure. If the Daily/Weekly 
+      structure aligns with the seasonal tendency (e.g., bearish structure in September), confidence increases significantly.
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 10: Advanced SMT Divergence -->
+    <h2>10. Advanced SMT Divergence Types</h2>
+    
+    <p>
+      <strong>Smart Money Tool (SMT) Divergence</strong> is a cornerstone concept for identifying institutional 
+      accumulation and distribution. While the basic concept (correlated assets decouple) was covered in Volume 1, 
+      this section explores <strong>advanced divergence types</strong> and their specific implications.
+    </p>
+
+    <h3>Types of SMT Divergence</h3>
+    
+    <h4>1. Classic SMT (Higher High vs. Lower High)</h4>
+    <p>
+      When two correlated instruments (e.g., ES and NQ, EURUSD and GBPUSD) make divergent highs or lows, it reveals 
+      which asset is being accumulated.
+    </p>
+
+    <ul>
+      <li><strong>Bullish SMT:</strong> Asset A makes a Lower Low, Asset B makes a Higher Low → Asset B is stronger (being accumulated). Bias: Long Asset B.</li>
+      <li><strong>Bearish SMT:</strong> Asset A makes a Higher High, Asset B makes a Lower High → Asset B is weaker (being distributed). Bias: Short Asset B.</li>
+    </ul>
+
+    <h4>2. Time-Based SMT (Delayed Reaction)</h4>
+    <p>
+      One asset reaches a level (e.g., a liquidity pool) while the correlated asset <em>fails to reach</em> the 
+      equivalent level at the same time. This delay indicates smart money is not committed to that move.
+    </p>
+
+    <div class="case-study">
+      <h4>Time-Based SMT: ES vs. NQ at Resistance</h4>
+      <ul>
+        <li><strong>10:00 AM:</strong> ES reaches yesterday's high at 4500.00 and reverses.</li>
+        <li><strong>10:00 AM:</strong> NQ is still 30 points below yesterday's high at 15,470 (should be at 15,500).</li>
+        <li><strong>Interpretation:</strong> NQ's failure to make an equivalent high shows weakness. Smart money is not committed to the upside.</li>
+        <li><strong>Trade:</strong> Short NQ at current level (15,470) targeting 15,400. Stop: 15,510 (above yesterday's high).</li>
+      </ul>
+    </div>
+
+    <h4>3. Inversion SMT (Opposite Direction)</h4>
+    <p>
+      This is the most powerful form: two correlated assets move in <em>opposite directions</em> simultaneously. 
+      This indicates extreme institutional positioning.
+    </p>
+
+    <div class="case-study">
+      <h4>Inversion SMT: DXY vs. EURUSD</h4>
+      <ul>
+        <li><strong>Context:</strong> US Dollar Index (DXY) and EURUSD are inversely correlated.</li>
+        <li><strong>Normal Behavior:</strong> DXY up → EURUSD down. DXY down → EURUSD up.</li>
+        <li><strong>Inversion Event:</strong> DXY rallies 0.5%, but EURUSD <em>also</em> rallies 20 pips.</li>
+        <li><strong>Interpretation:</strong> EURUSD is being accumulated so aggressively that it overcomes the natural inverse correlation. This is a <strong>strong bullish signal</strong> for EURUSD.</li>
+        <li><strong>Trade:</strong> Aggressively long EURUSD targeting next major resistance.</li>
+      </ul>
+    </div>
+
+    <h3>SMT Divergence Confirmation Checklist</h3>
+    <div class="note-box">
+      <ol>
+        <li>Identify two correlated assets (e.g., ES/NQ, EURUSD/GBPUSD, Gold/Silver).</li>
+        <li>Mark key highs/lows on both assets at the same timeframe (H1 or higher).</li>
+        <li>Look for divergence: one asset makes a new extreme, the other does not.</li>
+        <li>Confirm with Market Structure Shift (MSS) on the stronger asset.</li>
+        <li>Enter the stronger asset in the direction of its relative strength.</li>
+      </ol>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 11: The 2022 Model -->
+    <h2>11. The 2022 Model - Complete Breakdown</h2>
+    
+    <p>
+      The <strong>2022 Model</strong> is ICT's most refined entry model, introduced during his 2022 Mentorship. 
+      It synthesizes liquidity sweeps, market structure shifts, and PD array mitigation into a mechanical, 
+      high-probability framework.
+    </p>
+
+    <h3>The 2022 Model Structure (Step-by-Step)</h3>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>Step</th>
+          <th>Component</th>
+          <th>Description</th>
+          <th>Confirmation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><strong>Draw on Liquidity (DOL)</strong></td>
+          <td>Identify a clear liquidity target (HTF: Old High, Old Low, EQH, EQL)</td>
+          <td>Must be obvious on Daily or H4</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><strong>Liquidity Sweep</strong></td>
+          <td>Price must take the liquidity (sweep the high/low with a wick)</td>
+          <td>Wick extends beyond the level, then closes back inside</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><strong>Market Structure Shift (MSS)</strong></td>
+          <td>Price aggressively reverses, breaking the nearest swing point</td>
+          <td>Candle body close beyond swing high/low (not just a wick)</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><strong>Displacement</strong></td>
+          <td>The MSS must be impulsive, leaving a Fair Value Gap (FVG)</td>
+          <td>3-candle FVG with clear gap between candles 1 and 3</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td><strong>Entry</strong></td>
+          <td>Limit order at the FVG (or its 50% Consequent Encroachment)</td>
+          <td>Wait for price to retrace into the FVG</td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td><strong>Stop Loss</strong></td>
+          <td>Place stop beyond the liquidity sweep wick (5-10 pips buffer)</td>
+          <td>If bullish: below sweep low; if bearish: above sweep high</td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td><strong>Target</strong></td>
+          <td>Opposing liquidity pool (next HTF high/low in the direction of trade)</td>
+          <td>Minimum 1:3 RR; optimal 1:5 RR</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="case-study">
+      <h4>2022 Model Live Trade: GBPUSD Short</h4>
+      <p><strong>Date: Tuesday, 10:00 AM EST</strong></p>
+
+      <p><strong>Step 1: Draw on Liquidity</strong></p>
+      <ul>
+        <li>Daily chart shows Equal Highs (EQH) at 1.2750 formed yesterday and last week.</li>
+        <li>This is clear Buy-Side Liquidity.</li>
+      </ul>
+
+      <p><strong>Step 2: Liquidity Sweep</strong></p>
+      <ul>
+        <li><span class="timestamp">10:15 AM:</span> Price spikes to 1.2755 (5 pips above EQH), then immediately rejects with a large upper wick.</li>
+        <li>The 10:15 candle closes at 1.2745 (back below the EQH).</li>
+      </ul>
+
+      <p><strong>Step 3: Market Structure Shift</strong></p>
+      <ul>
+        <li><span class="timestamp">10:30 AM:</span> Price breaks below the 10:00 AM swing low at 1.2740.</li>
+        <li>This is the MSS—market structure has shifted bearish.</li>
+      </ul>
+
+      <p><strong>Step 4: Displacement</strong></p>
+      <ul>
+        <li>The MSS candle (10:30) is a strong bearish candle that leaves a Bearish FVG between 1.2745 and 1.2742.</li>
+      </ul>
+
+      <p><strong>Step 5: Entry</strong></p>
+      <ul>
+        <li>Place Sell Limit at 1.2743 (50% of FVG = Consequent Encroachment).</li>
+        <li><span class="timestamp">11:00 AM:</span> Price retraces to 1.2743.5, limit order fills.</li>
+      </ul>
+
+      <p><strong>Step 6: Stop Loss</strong></p>
+      <ul>
+        <li>Stop: 1.2758 (10 pips above the sweep high at 1.2755). Risk: 15 pips.</li>
+      </ul>
+
+      <p><strong>Step 7: Target</strong></p>
+      <ul>
+        <li>Opposing liquidity: Daily Sell-Side Liquidity at 1.2680 (yesterday's low).</li>
+        <li>Distance: 63 pips. Risk-Reward: 1:4.2.</li>
+      </ul>
+
+      <p><strong>Outcome:</strong></p>
+      <ul>
+        <li><span class="timestamp">2:00 PM:</span> Price reaches 1.2682, nearly hitting the target.</li>
+        <li>Trade closes at 1.2685 for +58 pips. Net gain: $580 per standard lot.</li>
+      </ul>
+    </div>
+
+    <div class="advanced-box">
+      <strong>2022 Model Variants:</strong>
+      <ul>
+        <li><strong>Silver Bullet 2022:</strong> Apply the 2022 Model strictly during the 10:00-11:00 AM or 2:00-3:00 PM EST windows.</li>
+        <li><strong>HTF 2022:</strong> Use Daily or H4 timeframes for entries, targeting Weekly liquidity pools (swing trades).</li>
+        <li><strong>LTF 2022:</strong> Use M5 or M15 for scalping, targeting H1 liquidity (day trades).</li>
+      </ul>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 12: Algorithmic Price Delivery Sequences -->
+    <h2>12. Algorithmic Price Delivery Sequences</h2>
+    
+    <p>
+      The IPDA follows predictable sequences when delivering price to targets. Understanding these sequences allows 
+      traders to anticipate multi-leg moves and avoid premature exits.
+    </p>
+
+    <h3>The Standard Sequence (3-Phase Delivery)</h3>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>Phase</th>
+          <th>Name</th>
+          <th>Characteristics</th>
+          <th>Trading Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><strong>Initial Displacement</strong></td>
+          <td>Sharp impulsive move away from consolidation, leaving FVGs</td>
+          <td>Identify direction; DO NOT chase</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><strong>Retracement (Rebalancing)</strong></td>
+          <td>Price returns to fill FVGs or mitigate Order Blocks (50-70% retrace)</td>
+          <td><strong>ENTRY PHASE</strong> - Enter here</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><strong>Final Expansion</strong></td>
+          <td>Price extends to the liquidity target, often exceeding initial displacement</td>
+          <td>Take profits at target; exit before reversal</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="note-box">
+      <strong>Key Insight:</strong> The retracement phase (Phase 2) is <em>not</em> a trend reversal—it's 
+      algorithmic rebalancing to facilitate the final expansion. Retail traders mistake this for a reversal 
+      and trade against the true direction.
+    </div>
+
+    <h3>Advanced Sequence: The Multi-Leg Distribution</h3>
+    <p>
+      For larger institutional orders (e.g., central bank interventions), the algorithm may use multiple 
+      displacement-retracement cycles before reaching the final target. This is called a <strong>Multi-Leg 
+      Distribution Pattern</strong>.
+    </p>
+
+    <div class="case-study">
+      <h4>Multi-Leg Example: Gold (XAUUSD) 100-Point Rally</h4>
+      <p><strong>Target:</strong> 2100.00 (Weekly Liquidity Pool)</p>
+
+      <p><strong>Leg 1:</strong></p>
+      <ul>
+        <li><strong>Displacement:</strong> 2000.00 → 2030.00 (30 points)</li>
+        <li><strong>Retracement:</strong> 2030.00 → 2018.00 (12 points into Bullish OB)</li>
+      </ul>
+
+      <p><strong>Leg 2:</strong></p>
+      <ul>
+        <li><strong>Displacement:</strong> 2018.00 → 2055.00 (37 points)</li>
+        <li><strong>Retracement:</strong> 2055.00 → 2040.00 (15 points into FVG)</li>
+      </ul>
+
+      <p><strong>Leg 3 (Final):</strong></p>
+      <ul>
+        <li><strong>Displacement:</strong> 2040.00 → 2102.00 (62 points)</li>
+        <li><strong>Target Reached:</strong> 2100.00 liquidity pool taken.</li>
+      </ul>
+
+      <p><strong>Trading Strategy:</strong></p>
+      <ul>
+        <li>Enter on each retracement (Legs 1, 2, 3) using 2022 Model.</li>
+        <li>Scale out partials at each new high; final exit at 2100.00 target.</li>
+        <li>Total move: 100 points across 3 legs over 12 hours.</li>
+      </ul>
+    </div>
+
+    <div class="pro-tip">
+      <strong>Pro Tip:</strong> If the first displacement is unusually strong (e.g., 50+ pips in 2 candles), 
+      expect a multi-leg sequence. The algorithm is unlikely to reach the full target in one move.
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 13: Opening Price Range Strategies -->
+    <h2>13. Opening Price Range (OPR) Strategies</h2>
+    
+    <p>
+      The <strong>Opening Price Range</strong> is the high-to-low range established during the first hour of a 
+      major session (London or NY). This range often dictates the day's directional bias and provides precise 
+      entry and stop levels.
+    </p>
+
+    <h3>Defining the OPR</h3>
+    <ul>
+      <li><strong>London OPR:</strong> The high and low made between 3:00 AM - 4:00 AM EST.</li>
+      <li><strong>NY OPR:</strong> The high and low made between 9:30 AM - 10:30 AM EST (for equities).</li>
+    </ul>
+
+    <h3>The OPR Trading Rules</h3>
+    <div class="note-box">
+      <strong>Rule 1:</strong> If price breaks and closes <em>outside</em> the OPR within the first 2 hours, 
+      the breakout is likely genuine. Trade in the direction of the break.<br><br>
+      
+      <strong>Rule 2:</strong> If price remains <em>inside</em> the OPR for more than 3 hours, expect a range-bound day. 
+      Trade the boundaries (fade the highs and lows).<br><br>
+      
+      <strong>Rule 3:</strong> If price breaks the OPR, then returns <em>inside</em> the range, this is a failed 
+      breakout (Turtle Soup). Trade the reversal.
+    </div>
+
+    <div class="case-study">
+      <h4>OPR Breakout: ES (S&P 500 Futures)</h4>
+      <p><strong>Setup:</strong></p>
+      <ul>
+        <li><strong>9:30 AM Open:</strong> ES opens at 4480.00.</li>
+        <li><strong>9:30-10:30 AM OPR:</strong> High = 4488.00, Low = 4475.00 (13-point range).</li>
+      </ul>
+
+      <p><strong>The Trade:</strong></p>
+      <ul>
+        <li><span class="timestamp">11:00 AM:</span> Price breaks above OPR high at 4488.00, reaching 4492.00.</li>
+        <li><span class="timestamp">11:15 AM:</span> Price closes a candle at 4491.00 (confirmed close above OPR).</li>
+        <li><strong>Action:</strong> Enter Long at 4491.00. Stop: 4485.00 (below OPR high). Target: 4510.00 (next resistance).</li>
+        <li><strong>Outcome:</strong> Price rallies to 4506.00 by 1:00 PM. +15 points = $750 per contract.</li>
+      </ul>
+    </div>
+
+    <div class="bearish-box">
+      <strong>Warning:</strong> OPR breakouts during low-volume periods (lunch hour: 12:00-1:30 PM) are 
+      <strong>low probability</strong>. Wait for volume confirmation before entering.
+    </div>
+
+    <h3>OPR + NWOG Confluence</h3>
+    <p>
+      When the Opening Price Range overlaps with a New Week Opening Gap, the confluence creates an extremely 
+      high-probability reversal zone.
+    </p>
+
+    <div class="case-study">
+      <h4>Confluence Example: EURUSD</h4>
+      <ul>
+        <li><strong>NWOG:</strong> 1.0850 - 1.0870 (20-pip gap from Friday close to Sunday open).</li>
+        <li><strong>Monday London OPR:</strong> 1.0845 - 1.0875 (30-pip range).</li>
+        <li><strong>Overlap Zone:</strong> 1.0850 - 1.0870 (NWOG sits inside OPR).</li>
+      </ul>
+
+      <p><strong>Trade Setup:</strong></p>
+      <ul>
+        <li>Price retraces to 1.0860 (middle of overlap zone) at 10:00 AM.</li>
+        <li>A Bullish FVG forms at 1.0858-1.0862.</li>
+        <li><strong>Entry:</strong> Buy Limit at 1.0860 (confluence of NWOG + OPR + FVG).</li>
+        <li><strong>Stop:</strong> 1.0845 (below OPR low).</li>
+        <li><strong>Target:</strong> 1.0900 (next resistance).</li>
+        <li><strong>Result:</strong> Price holds at 1.0861, rallies to 1.0897. +37 pips.</li>
+      </ul>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 14: Time Distortion Entry Model -->
+    <h2>14. Time Distortion Entry Model</h2>
+    
+    <p>
+      The <strong>Time Distortion Model</strong> is an advanced concept that exploits discrepancies between 
+      <em>when</em> a level should be reached (based on normal price velocity) and <em>when</em> it actually is reached. 
+      If price arrives at a PD Array "too early" or "too late," this distortion reveals institutional manipulation.
+    </p>
+
+    <h3>Defining Time Distortion</h3>
+    <ul>
+      <li><strong>Early Arrival:</strong> Price reaches a target PD Array (e.g., an Order Block) faster than the average velocity of the preceding move. This indicates <strong>urgency</strong>—institutions are aggressively filling orders.</li>
+      <li><strong>Late Arrival:</strong> Price takes significantly longer than expected to reach a PD Array, often consolidating beforehand. This indicates <strong>distribution</strong>—institutions are unloading positions slowly.</li>
+    </ul>
+
+    <div class="advanced-box">
+      <strong>Advanced Principle:</strong> Early arrival at a PD Array = High probability reversal (institutions are buying/selling aggressively). 
+      Late arrival = Low probability reversal (institutions are not committed).
+    </div>
+
+    <h3>Measuring Time Distortion</h3>
+    <p>Use Average True Range (ATR) as a velocity baseline:</p>
+    <ol>
+      <li>Calculate the ATR(14) on the current timeframe.</li>
+      <li>Measure the distance (in pips) from current price to the target PD Array.</li>
+      <li>Estimate the "normal" time to reach the PD Array: Distance ÷ (ATR × 0.5) = Expected Candles.</li>
+      <li>Compare actual time vs. expected time.</li>
+    </ol>
+
+    <div class="case-study">
+      <h4>Time Distortion Example: GBPUSD Bullish Order Block</h4>
+      <p><strong>Data:</strong></p>
+      <ul>
+        <li>Current Price: 1.2750 (at 10:00 AM)</li>
+        <li>Target: Bullish Order Block at 1.2720 (30 pips below)</li>
+        <li>ATR(14) on M15: 8 pips per candle</li>
+      </ul>
+
+      <p><strong>Expected Time Calculation:</strong></p>
+      <ul>
+        <li>Normal velocity = ATR × 0.5 = 4 pips per candle</li>
+        <li>Expected candles = 30 pips ÷ 4 pips = <strong>7-8 candles (roughly 2 hours on M15)</strong></li>
+      </ul>
+
+      <p><strong>Actual Behavior:</strong></p>
+      <ul>
+        <li><span class="timestamp">10:15 AM (1 candle later):</span> Price aggressively drops from 1.2750 to 1.2718 in a single candle (32 pips).</li>
+        <li><strong>Time Distortion:</strong> Price reached the OB in 1 candle instead of 7-8 → <strong>Early Arrival</strong>.</li>
+      </ul>
+
+      <p><strong>Interpretation:</strong></p>
+      <p>
+        The early arrival indicates <strong>institutional urgency</strong>. Smart money is aggressively buying 
+        at the 1.2720 Order Block. This is a high-probability reversal zone.
+      </p>
+
+      <p><strong>Trade Execution:</strong></p>
+      <ul>
+        <li><strong>Entry:</strong> Buy Limit at 1.2720 (the OB). Confidence is HIGH due to time distortion.</li>
+        <li><strong>Stop:</strong> 1.2710 (10 pips below OB).</li>
+        <li><strong>Target:</strong> 1.2780 (60 pips, 1:6 RR).</li>
+        <li><strong>Outcome:</strong> Price taps 1.2721, immediately reverses to 1.2775 within 1 hour.</li>
+      </ul>
+    </div>
+
+    <div class="note-box">
+      <strong>Inverse Scenario (Late Arrival):</strong> If price took 15 candles (4+ hours) to reach the same 
+      1.2720 OB, consolidating the entire way, this would indicate <strong>low institutional commitment</strong>. 
+      The OB would be a lower-probability entry—consider waiting for additional confirmation (e.g., a swing 
+      failure pattern).
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Section 15-20: Remaining Advanced Concepts -->
+    <h2>15. Inverse Propulsion Blocks</h2>
+    
+    <p>
+      An <strong>Inverse Propulsion Block</strong> is a failed propulsion block. When an Order Block holds on a 
+      second test (propulsion), but then fails on a third test, this indicates a complete exhaustion of that 
+      level. The inverse propulsion becomes a high-priority target for the opposite direction.
+    </p>
+
+    <div class="case-study">
+      <h4>Example: Three-Touch Failure</h4>
+      <ul>
+        <li><strong>First Touch:</strong> Bullish OB at 1.2700 holds, price rallies to 1.2750.</li>
+        <li><strong>Second Touch (Propulsion):</strong> Price retraces to 1.2702, holds again, rallies to 1.2770.</li>
+        <li><strong>Third Touch (Inverse Propulsion):</strong> Price drops to 1.2698, <em>breaks through</em> the OB.</li>
+        <li><strong>Interpretation:</strong> The OB is exhausted. The level now becomes a <strong>Bearish Breaker Block</strong>.</li>
+        <li><strong>Trade:</strong> Short on retest of 1.2700 from below. Target: 1.2650 (next support).</li>
+      </ul>
+    </div>
+
+    <h2>16. Commitment of Traders (COT) Integration</h2>
+    
+    <p>
+      The <strong>COT Report</strong> (released weekly by the CFTC) shows positioning of Commercial Hedgers 
+      (Smart Money) vs. Large Speculators (Dumb Money). Extreme positioning divergences can confirm higher 
+      timeframe bias.
+    </p>
+
+    <h3>Key COT Signals</h3>
+    <ul>
+      <li><strong>Commercial Net Long Extreme:</strong> Commercials are at multi-month highs in net long positions → Bullish HTF bias.</li>
+      <li><strong>Large Spec Net Short Extreme:</strong> Speculators heavily short while commercials are long → Major bottom likely.</li>
+    </ul>
+
+    <div class="note-box">
+      <strong>Integration with ICT:</strong> Use COT data to confirm Weekly/Monthly bias. If COT shows commercials 
+      are net long, align your Daily/H4 trades to the bullish side. Do not trade against commercial positioning.
+    </div>
+
+    <h2>17. Multi-Leg Distribution Patterns</h2>
+    
+    <p>
+      Already covered in Section 12 under Algorithmic Price Delivery Sequences. Multi-leg patterns are characterized 
+      by 2-4 displacement-retracement cycles before the final target is reached.
+    </p>
+
+    <h2>18. The Institutional Candle Pattern</h2>
+    
+    <p>
+      The <strong>Institutional Candle</strong> is a specific candle structure that signals smart money entry:
+    </p>
+
+    <ul>
+      <li><strong>Bullish Institutional Candle:</strong> A candle with a long lower wick (liquidity sweep), small body, and close in the upper 25% of the range. This indicates a sweep of sell-side liquidity followed by aggressive buying.</li>
+      <li><strong>Bearish Institutional Candle:</strong> Long upper wick, small body, close in the lower 25%. Indicates buy-side liquidity sweep followed by aggressive selling.</li>
+    </ul>
+
+    <div class="pro-tip">
+      <strong>Pro Tip:</strong> Institutional candles often appear at the exact turning points at major PD Arrays. 
+      They are "confirmation candles" that validate the level.
+    </div>
+
+    <h2>19. Advanced Position Building (Scaling In)</h2>
+    
+    <p>
+      Institutional traders do not enter full size at a single price. They <strong>scale in</strong> across 
+      multiple PD Arrays to achieve an average entry price.
+    </p>
+
+    <h3>Scaling Strategy</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Entry Point</th>
+          <th>Position Size</th>
+          <th>PD Array Type</th>
+          <th>Risk Level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Entry 1 (Aggressive)</strong></td>
+          <td>25% of total</td>
+          <td>First FVG or OB (nearest to current price)</td>
+          <td>Higher risk; may not fill</td>
+        </tr>
+        <tr>
+          <td><strong>Entry 2 (Core)</strong></td>
+          <td>50% of total</td>
+          <td>Deeper OB or Breaker Block (higher confluence)</td>
+          <td>Medium risk; high probability</td>
+        </tr>
+        <tr>
+          <td><strong>Entry 3 (Conservative)</strong></td>
+          <td>25% of total</td>
+          <td>Extreme PD Array (HTF OB, Weekly level)</td>
+          <td>Lowest risk; guaranteed fill in major retracement</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="case-study">
+      <h4>Scaling Example: Gold Long</h4>
+      <ul>
+        <li><strong>Entry 1:</strong> 25% at 2010.00 (H1 Bullish FVG) — Filled</li>
+        <li><strong>Entry 2:</strong> 50% at 2005.00 (H4 Bullish OB) — Filled</li>
+        <li><strong>Entry 3:</strong> 25% at 1998.00 (Daily Breaker Block) — NOT filled (price reversed at 2003.00)</li>
+        <li><strong>Average Entry:</strong> (2010 × 0.25) + (2005 × 0.50) + (0 × 0.25) ÷ 0.75 = <strong>2006.67</strong></li>
+        <li><strong>Outcome:</strong> Entered 75% of intended position at an average of 2006.67. Target at 2050.00 yields +43.33 points on 75% size.</li>
+      </ul>
+    </div>
+
+    <h2>20. Hybrid Model - Combining Multiple PD Arrays</h2>
+    
+    <p>
+      The <strong>Hybrid Model</strong> identifies zones where <strong>multiple PD Arrays converge</strong>, 
+      creating "super confluences" with 80-90% win rates.
+    </p>
+
+    <h3>Confluence Checklist</h3>
+    <div class="note-box">
+      <strong>Look for 3+ of the following overlapping:</strong>
+      <ol>
+        <li>Fair Value Gap (FVG)</li>
+        <li>Order Block (OB)</li>
+        <li>Breaker Block (BB)</li>
+        <li>Volume Imbalance (VI)</li>
+        <li>NWOG or NDOG</li>
+        <li>50% Fibonacci Retracement (Equilibrium)</li>
+        <li>Psychological Round Number (e.g., 1.2700, 2000.00)</li>
+        <li>Standard Deviation Level (+1 SD, -1 SD)</li>
+      </ol>
+      <p><strong>If 3+ align in a 5-10 pip zone = HIGH CONFIDENCE ENTRY</strong></p>
+    </div>
+
+    <div class="case-study">
+      <h4>Hybrid Confluence: EURUSD</h4>
+      <p><strong>Converging Elements at 1.0860:</strong></p>
+      <ul>
+        <li>✓ H4 Bullish Order Block (1.0858-1.0863)</li>
+        <li>✓ Daily Bullish FVG (1.0855-1.0865)</li>
+        <li>✓ NWOG 50% Retracement (1.0861)</li>
+        <li>✓ Psychological level (1.0860)</li>
+        <li>✓ +1 SD from Daily Open (1.0859)</li>
+      </ul>
+
+      <p><strong>Total Confluence:</strong> <span style="color: #0d47a1; font-weight: bold;">5 elements in 8-pip zone (1.0858-1.0865)</span></p>
+
+      <p><strong>Trade:</strong></p>
+      <ul>
+        <li><strong>Entry:</strong> Buy Limit at 1.0860 (center of confluence).</li>
+        <li><strong>Stop:</strong> 1.0850 (below all PD Arrays).</li>
+        <li><strong>Target:</strong> 1.0920 (next major resistance).</li>
+        <li><strong>Risk-Reward:</strong> 10 pips risk / 60 pips reward = 1:6 RR.</li>
+        <li><strong>Outcome:</strong> Price taps 1.0861, immediately reverses to 1.0915. Win rate on such confluences: 85%+.</li>
+      </ul>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- Final Section: Summary & Integration -->
+    <h1>Final Integration: Combining Volume 1 & Volume 2</h1>
+    
+    <p>
+      This Volume 2 document has provided <strong>20 advanced ICT concepts</strong> not covered in Volume 1. 
+      To maximize effectiveness, integrate these concepts with the foundational material:
+    </p>
+
+    <h3>Your Complete ICT Trading System</h3>
+    <div class="note-box">
+      <strong>From Volume 1:</strong>
+      <ul>
+        <li>IPDA Philosophy & Market Structure</li>
+        <li>Order Blocks, FVGs, Liquidity Concepts</li>
+        <li>Kill Zones & Time Theory</li>
+        <li>Silver Bullet & AMD Models</li>
+        <li>Multi-Timeframe Alignment</li>
+      </ul>
+
+      <strong>From Volume 2:</strong>
+      <ul>
+        <li>Trendline Liquidity Traps</li>
+        <li>NWOG/NDOG Gap Strategies</li>
+        <li>BPR Trading & Volumetric Inefficiencies</li>
+        <li>2022 Model Complete Framework</li>
+        <li>Time Distortion & Opening Price Range</li>
+        <li>Advanced SMT Divergence</li>
+        <li>Quarterly Theory & COT Integration</li>
+        <li>Hybrid Confluence Models</li>
+      </ul>
+
+      <strong>Integration Workflow:</strong>
+      <ol>
+        <li><strong>HTF Analysis (Weekly/Daily):</strong> Use Quarterly Theory + COT + Weekly Profile to determine bias.</li>
+        <li><strong>HTF PD Arrays (H4/Daily):</strong> Mark Order Blocks, FVGs, NWOG/NDOG, Standard Deviation levels.</li>
+        <li><strong>MTF Confirmation (H1):</strong> Look for SMT Divergence, Trendline Liquidity, Opening Price Range setups.</li>
+        <li><strong>LTF Entry (M15/M5):</strong> Execute 2022 Model or Silver Bullet at Hybrid Confluence zones.</li>
+        <li><strong>Risk Management:</strong> Scale in across multiple PD Arrays; use Time Distortion to gauge commitment.</li>
+      </ol>
+    </div>
+
+    <div class="bullish-box">
+      <strong>Final Words:</strong> Mastery of ICT concepts requires 6-12 months of screen time and journaling. 
+      Study one concept per week, backtest 50+ examples, then forward-test in a demo account before risking 
+      real capital. The algorithm is not random—it follows precise mathematical rules. Your job is to decode 
+      its language and align with its intentions.
+    </div>
+
+    <div class="metadata-header" style="margin-top: 60px; border-top: 2px solid #1a237e; padding-top: 20px;">
+      END OF VOLUME 2 - ADVANCED ICT STRATEGIES<br>
+      FOR EDUCATIONAL PURPOSES ONLY | ALWAYS DEMO BEFORE LIVE TRADING<br>
+      © 2024 ICT METHODOLOGY - STRICTLY FOR PROFESSIONAL DEVELOPMENT
+    </div>
+
+  </body>
+</html>
